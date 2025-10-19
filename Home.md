@@ -1,3 +1,3 @@
 Welcome to the RFPAPP wiki!
 
-[Setup]
+[[Configure RFP Response Creator With OpenAI Integration](Configure-RFP-Response-Creator-With-OpenAI-Integration)]
