@@ -20,7 +20,10 @@ For the template, choose the default venue option. You can edit the template by 
 
 ### 4\. Upload Capacity Chart Prompt
 
-A capacity chart is required. Click the edit capacity chart button to upload or modify the chart.
+A capacity chart like this is required:
+<img width="1056" height="816" alt="Capacity-Chart" src="https://github.com/user-attachments/assets/a11959e6-cc25-4e58-9d3d-3ce16f8970f6" />
+
+Click the edit capacity chart button to upload or modify the chart.
 
 ![Upload Capacity Chart Prompt](https://static.guidde.com/v0/qg%2FCVZisrBqLAfB41RWqVrJh27J1U82%2Fno5u5i3Tc33RV4hk7UQci6%2Fkqh1nN6iBPoXSTN6CKbsF3_doc.png?alt=media&token=a9f54035-3d88-4a0b-aa65-f1c2fdaceaa4)
 
