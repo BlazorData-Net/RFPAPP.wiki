@@ -69,5 +69,3 @@ Return to the Home tab and click the Build Knowledgebase button to build your kn
 ![Enter Knowledgebase](https://github.com/user-attachments/assets/6ac09787-e0b4-4fc2-91a9-716c548fe871)
 
 This describes the process to set up the application to create an RFP response using AI. You can access the application for free at BlazorData.net
-
-[Powered by **guidde**](https://www.guidde.com)
